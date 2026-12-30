@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "language": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "brand_status": {
+      "enum": [
+        "DRAFT",
+        "PROPOSED",
+        "APPROVED"
+      ]
+    },
+    "locked_elements": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "owner": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "status": {
+            "enum": [
+              "PROPOSED",
+              "APPROVED"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "value": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "owner",
+          "status",
+          "source",
+          "value"
+        ]
+      }
+    },
+    "deliverables": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "depends_on": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          }
+        },
+        "required": [
+          "path",
+          "depends_on"
+        ]
+      }
+    },
+    "pending_reviews": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    }
+  },
+  "required": [
+    "project_id",
+    "version",
+    "language",
+    "brand_status",
+    "locked_elements",
+    "decisions",
+    "deliverables",
+    "pending_reviews"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "skill": "brandingoal",
+  "scope": {
+    "platforms": "user-selected; verify each exact placement from current official sources",
+    "asset_types": [
+      "raster-image",
+      "svg-vector"
+    ],
+    "formats": [
+      "PNG",
+      "JPEG",
+      "WEBP",
+      "GIF",
+      "ICO",
+      "SVG"
+    ],
+    "documents": [
+      "PDF",
+      "DOCX",
+      "XLSX",
+      "PPTX"
+    ]
+  },
+  "commands": {
+    "controller": "scripts/brandingoal.py",
+    "check": "check",
+    "asset_audit": "audit"
+  },
+  "technical_checks": {
+    "verify_actual_format": true,
+    "verify_actual_dimensions": true,
+    "verify_declared_aspect_ratio": true,
+    "verify_maximum_file_size_when_declared": true,
+    "verify_alpha_channel_when_transparency_required": true,
+    "require_human_background_review_when_transparency_required": true,
+    "svg_requires_viewbox": true,
+    "svg_embedded_or_external_images_fail_vector_source_check": true
+  },
+  "readiness_policy": {
+    "states": [
+      "READY",
+      "NEEDS_CORRECTION",
+      "UNVERIFIED",
+      "DRAFT",
+      "TECHNICALLY_VALID",
+      "VISUALLY_APPROVED",
+      "BLOCKED"
+    ],
+    "ready_requires": [
+      "all_applicable_technical_checks_pass",
+      "current_placement_specification_source",
+      "visual_review_pass",
+      "composition_review_pass",
+      "human_reviews_bound_to_sha256",
+      "document_review_for_documents"
+    ],
+    "unverified_properties_never_promoted_to_pass": true,
+    "automated_checks_do_not_claim_brand_fit_copy_accuracy_or_rights_clearance": true,
+    "platform_preview_is_separate_gate": true,
+    "secondary_specification_requires_platform_preview_pass": true,
+    "specification_max_age_days": 30
+  },
+  "output_policy": {
+    "generated_python_files_in_asset_or_project_directories": false,
+    "reports_written_only_to_explicit_report_path": true,
+    "single_skill_controller": "scripts/brandingoal.py",
+    "single_skill_quality_configuration": "config/quality-control.json"
+  },
+  "composition_preflight": {
+    "required_for_ready": true,
+    "required_checks": [
+      "canvas_and_safe_area",
+      "longest_copy_fit",
+      "alignment_and_spacing",
+      "breathing_room_balance",
+      "edge_fill_or_intentional_surround"
+    ],
+    "reviewer_and_iso_date_required": true,
+    "metadata_alone_never_passes": true
+  },
+  "document_checks": [
+    "content_preserved",
+    "rendered_all_units",
+    "accessibility",
+    "brand_consistency",
+    "links_and_formulas"
+  ]
+}

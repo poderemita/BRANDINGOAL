@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "project": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "format": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "platform": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "placement": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "dimensions_px": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "aspect_ratio": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "max_bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "units": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "ico_sizes": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "ratio_tolerance": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.01
+          },
+          "transparent_background": {
+            "type": "boolean"
+          },
+          "specification": {
+            "type": "object"
+          },
+          "visual_review": {
+            "type": "object"
+          },
+          "composition_review": {
+            "type": "object"
+          },
+          "document_review": {
+            "type": "object"
+          },
+          "transparent_background_review": {
+            "type": "object"
+          },
+          "platform_preview": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "project",
+    "assets"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "primitive": {
+    "white": "#FFFFFF",
+    "black": "#161616",
+    "blue": "#1544A8",
+    "green": "#125B33",
+    "red": "#8A200F"
+  },
+  "semantic": {
+    "surface": "white",
+    "ink": "black",
+    "accent": "blue",
+    "onAccent": "white",
+    "border": "black",
+    "success": "green",
+    "warning": "red"
+  },
+  "components": {
+    "button.fill": "accent",
+    "button.label": "onAccent"
+  },
+  "typography": {
+    "body": "system-ui, sans-serif",
+    "scale": [
+      16,
+      20,
+      28
+    ]
+  },
+  "spacing": [
+    4,
+    8,
+    16,
+    24
+  ]
+}

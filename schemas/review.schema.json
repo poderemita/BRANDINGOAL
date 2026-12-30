@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "status": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "UNVERIFIED"
+      ]
+    },
+    "reviewer": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "reviewer_type": {
+      "enum": [
+        "human",
+        "model"
+      ]
+    },
+    "checked_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "reviewed_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "checks": {
+      "type": "object",
+      "additionalProperties": {
+        "enum": [
+          "PASS",
+          "FAIL",
+          "UNVERIFIED"
+        ]
+      }
+    }
+  },
+  "required": [
+    "status"
+  ],
+  "if": {
+    "properties": {
+      "status": {
+        "const": "PASS"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "reviewer",
+      "reviewer_type",
+      "checked_at",
+      "reviewed_sha256"
+    ]
+  }
+}

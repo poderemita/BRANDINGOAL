@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "family": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "publisher": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "license": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "license_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "commercial_use": {
+      "enum": [
+        "PENDING",
+        "VERIFIED",
+        "RESTRICTED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "web_embedding": {
+      "enum": [
+        "PENDING",
+        "VERIFIED",
+        "RESTRICTED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "document_embedding": {
+      "enum": [
+        "PENDING",
+        "VERIFIED",
+        "RESTRICTED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "redistribution": {
+      "enum": [
+        "PENDING",
+        "VERIFIED",
+        "RESTRICTED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "checked_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "acquisition": {
+      "enum": [
+        "RECOMMENDED",
+        "OBTAINED",
+        "SUBSTITUTED"
+      ]
+    }
+  },
+  "required": [
+    "family",
+    "version",
+    "publisher",
+    "license",
+    "source_url",
+    "license_url",
+    "commercial_use",
+    "web_embedding",
+    "document_embedding",
+    "redistribution",
+    "checked_at",
+    "acquisition"
+  ]
+}

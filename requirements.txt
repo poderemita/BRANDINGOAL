@@ -1,0 +1,4 @@
+Pillow>=11.3,<14
+jsonschema>=4.23,<5
+pypdf>=6.1,<8
+defusedxml>=0.7,<1

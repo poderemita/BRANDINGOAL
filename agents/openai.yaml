@@ -1,0 +1,7 @@
+interface:
+  display_name: "BRANDINGOAL"
+  short_description: "Design brand identities, toolkits and branded documents"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#191635"
+  default_prompt: "Use $brandingoal to build a visual identity and a reusable brand toolkit from my references."

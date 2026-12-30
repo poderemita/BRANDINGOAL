@@ -1,0 +1,4 @@
+# Marks
+Choose wordmark for name recognition, lettermark or monogram for compact initials, pictorial or abstract marks for distinct silhouettes, combination marks or emblems where context is needed. Sketch a silhouette before detail. Refine optical axes, negative space, counters, overshoot and kerning. Establish clear space from a measured feature. Reduce until counters collapse and document a tested minimum above it.
+
+Deliver only requested primary, horizontal, vertical, symbol, reversed, one-color and micro lockups. Test on white, dark, photo and single ink. Preserve live editable type plus authorized outlines. Use clean closed paths, viewBox and no active or external dependencies. Render SVG and verify the exported raster separately. Distinguish original concepts from trademark clearance.

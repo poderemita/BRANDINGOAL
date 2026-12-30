@@ -1,0 +1,2 @@
+# Icons and favicons
+Use a shared grid, keylines, stroke, caps and corner language. Align edges to the rendered pixel grid and compensate visually for circles and diagonals. Reduce detail per size. Test 16, 24, 32 and 48 px, circular masks, inverted surfaces and one-color use. Retain counters and consistent perceived weight. For ICO encode actual square frames, inspect each and declare ico_sizes. Deliver SVG and PNG fallbacks where supported. Label functional icons accessibly.

@@ -1,0 +1,7 @@
+# Typography procurement
+
+Find candidates through [Google Fonts](https://fonts.google.com/), [family repositories](https://github.com/google/fonts) or the foundry. Choose by script coverage, tone, reading size and numerals. Before using a family obtain the actual license for that version from the publisher. Confirm no-cost commercial use for each intended channel, including logo work, web hosting, embedding, redistribution or modification as applicable. Reject personal-use-only, trial and unclear terms. If verification fails, mark the selection pending and try another family.
+
+Download needed weights and styles from the verified source when allowed. Record family, version, URLs, date, license, notices and restrictions. Include required license files with redistributed fonts. If redistribution is restricted provide source links instead. Use desktop TTF/OTF for editing and WOFF2 for web where permitted. For a CDN, use the publisher's stylesheet, load only used weights, configure swap and metric-compatible local fallbacks. Prefer self-hosting for offline or privacy-sensitive work. Test offline documents, missing fonts, accents, currency, tabular figures and right-to-left shaping where relevant.
+
+Test headline kerning, body measure, tracking, baseline rhythm, variable axes and tabular numerals at real sizes. Compare fallback wrapping offline in each target app. Keep font-license.json per family using schemas/font-license.schema.json. Record notes for attribution, permitted modifications and substitution. Do not treat a recommendation as an obtained file.

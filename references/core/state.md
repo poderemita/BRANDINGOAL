@@ -1,0 +1,4 @@
+# Project state and revisions
+For continuing projects keep brand-project.json and brand-tokens.json beside the client's work. Start from assets/templates. Validate with the matching schemas. Reload latest state before changes and reconcile conflicting versions with the user. Record source, version, decision owner, proposed vs approved status, locked properties and dependency paths per output. Keep a dated change log and original bytes. Never persist client data inside the skill.
+
+For scoped edits list allowed changes, freeze all other text, tokens, photography, layout and dimensions. Compare rendered pages or pixels against the approved version and examine every changed region. Compare command reports byte equality and raster difference bounds. Explain unavoidable differences. Update only affected derivatives, increment version, remove stale reviews and recheck outputs and archive. On interruption record pending checks and the next operation.

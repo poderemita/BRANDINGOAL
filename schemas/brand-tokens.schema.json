@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "primitive": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^#[a-fA-F0-9]{6}$"
+      }
+    },
+    "semantic": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "required": [
+        "surface",
+        "ink",
+        "accent",
+        "onAccent",
+        "border",
+        "success",
+        "warning"
+      ]
+    },
+    "components": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "typography": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "spacing": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    }
+  },
+  "required": [
+    "primitive",
+    "semantic",
+    "components",
+    "typography",
+    "spacing"
+  ]
+}

@@ -1,0 +1,6 @@
+# Reference research
+For a site compare desktop and mobile renders with computed styles, variables, hover and focus states. Log page, selector or sample region, date, background, text, border, accent, opacity, font family/weight, leading, grid, gutters, corner radius, buttons, cards, icons and lighting. Separate CSS declarations, composited pixels, inferred tokens and owner-confirmed rules.
+
+For images normalize to sRGB with a known profile, sample multiple interior regions away from anti-aliasing, separate foreground, photography and background, cluster near shades perceptually and retain gradients with stops. Record sample coordinates, coverage, HEX, role and confidence. Compare references at equal scale. Flag uncertain font matches. A dominant photographic color need not be institutional.
+
+For inspiration search Google Images, Pinterest and stock galleries using category, material, audience and composition terms. Trace to original creators and license pages. Record accessible sources, useful traits and prohibited uses. Do not copy protected marks. Verify commercial use, logo restrictions, attribution, redistribution and releases for every reused asset. Replace unclear assets with originals.

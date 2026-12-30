@@ -1,0 +1,13 @@
+{
+  "SVG": "SVG for scalable marks. Set viewBox, remove scripts and external dependencies, check paths and render at target size.",
+  "PNG": "PNG for sharp type and alpha. Inspect edges on light and dark fields.",
+  "JPEG": "JPEG for opaque photographs. Flatten against intended background and check compression halos.",
+  "WebP": "WebP for compact web imagery. Compare lossy and lossless output and supply a compatible fallback when needed.",
+  "ICO": "ICO for favicons. Encode real square frames such as 16, 32, 48 and 256, inspect each at native size.",
+  "GIF": "GIF for short loops. Check indexed palette, transparency, disposal, timing, loop seam, flashing and a static alternative.",
+  "screen": "For screen exports use sRGB. Reopen actual files and check encoded type, dimensions and byte budget.",
+  "PDF": "Apply PDF proofing in references/documents/pdf.md",
+  "XLSX": "Apply XLSX proofing in references/documents/xlsx.md",
+  "DOCX": "Apply DOCX proofing in references/documents/docx.md",
+  "PPTX": "Apply PPTX proofing in references/documents/pptx.md"
+}

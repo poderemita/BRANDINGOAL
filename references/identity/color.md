@@ -1,0 +1,4 @@
+# Color, components and tokens
+Start from assets/templates/brand-tokens.json. Define primitive HEX values, semantic surface, ink, accent, onAccent, border, success and warning, then map components and states to semantic roles. Resolve references and reject missing names. Store type scale, fallback, spacing, radius and icon grid. Version light and dark variants separately. Derive CSS, slide themes, Office styles and chart series from one approved source.
+
+Record sRGB and HEX, use HSL for adjustments, OKLCH for perceptual ramps and Lab for comparison under the same reference conditions. Check gamut and contrast after conversion. Preserve source values alongside corrections. Convert print colors with the printer's ICC profile. Check actual text on every image region, hover, focus, error and disabled states. Use the contrast command for solid sRGB pairs.

@@ -1,0 +1,74 @@
+{
+  "Google Drive": {
+    "input": "authorized file id and scope",
+    "output": "verified source or native edit",
+    "procedure": "Locate authorized originals and latest templates. Use the Docs, Sheets or Slides skill for native edits. Preserve originals and sharing settings. Check exported copies for font or layout changes.",
+    "fallback": "use a supplied local copy, never change sharing",
+    "stop": "Missing rights, destination authority or indispensable source. Continue independent outputs.",
+    "skill": "google-drive:google-drive"
+  },
+  "Product Design": {
+    "input": "URL, screenshot or UI brief",
+    "output": "responsive states and tokens",
+    "procedure": "Use index to select audit, ideate, URL or image workflows. Translate observations into tokens, components and responsive states.",
+    "fallback": "manual component specification with unknowns",
+    "stop": "Missing rights, destination authority or indispensable source. Continue independent outputs.",
+    "skill": "product-design:index"
+  },
+  "imagegen": {
+    "input": "raster brief and permitted inputs",
+    "output": "inspected bitmap",
+    "procedure": "Generate raster concepts or edit supplied imagery using the built-in workflow. Inspect results and typeset exact copy separately when needed.",
+    "fallback": "keep a concept brief and disclose missing generation",
+    "stop": "Missing rights, destination authority or indispensable source. Continue independent outputs.",
+    "skill": "imagegen"
+  },
+  "Creative Production": {
+    "input": "campaign brief, channels and variants",
+    "output": "coordinated board and approved outputs",
+    "procedure": "Use intake and produce for coordinated campaigns. Keep one brief, board, approved master and placement variants.",
+    "fallback": "local shot list and versioned files",
+    "stop": "Missing rights, destination authority or indispensable source. Continue independent outputs.",
+    "skill": "creative-production:produce"
+  },
+  "Visualize": {
+    "input": "comparison question and data",
+    "output": "accessible comparison",
+    "procedure": "Explain relationships or compare palettes and layouts visually. Label samples and units and offer a text equivalent.",
+    "fallback": "labeled text table",
+    "stop": "Missing rights, destination authority or indispensable source. Continue independent outputs.",
+    "skill": "visualize:visualize"
+  },
+  "Documents": {
+    "input": "copy, styles and theme",
+    "output": "editable DOCX and proof",
+    "procedure": "Build editable DOCX with theme colors, named heading and paragraph styles, accessible tables, repeating headers, page numbers and controlled breaks. Render and inspect every page for widows, overflow and font substitution.",
+    "fallback": "structured copy and styles, flag missing DOCX",
+    "stop": "Missing rights, destination authority or indispensable source. Continue independent outputs.",
+    "skill": "documents:documents"
+  },
+  "PDF": {
+    "input": "page brief, output profile",
+    "output": "rendered PDF and page proof",
+    "procedure": "Choose page size and margins, preserve selectable text and vector logos, verify font embedding, links, reading order and page boxes. For print obtain trim, bleed and output profile from the printer. Render every page and inspect at actual size.",
+    "fallback": "editable layout, flag missing PDF",
+    "stop": "Missing rights, destination authority or indispensable source. Continue independent outputs.",
+    "skill": "pdf:pdf"
+  },
+  "Spreadsheets": {
+    "input": "source data, formulas and tokens",
+    "output": "recalculated workbook and print checks",
+    "procedure": "Build XLSX with theme colors, consistent input and formula styles, readable number formats, filters, frozen headers and print ranges. Preserve formulas and source data. Recalculate, check totals and errors, inspect widths, charts and printed pages.",
+    "fallback": "preserve input and report missing workbook or engine",
+    "stop": "Missing rights, destination authority or indispensable source. Continue independent outputs.",
+    "skill": "spreadsheets:Spreadsheets"
+  },
+  "Presentations": {
+    "input": "story, ratio and tokens",
+    "output": "editable slides and renders",
+    "procedure": "Build editable PPTX using theme fonts, master layouts, repeated margins and branded charts. Render each slide and check clipping, contrast and projector readability.",
+    "fallback": "storyboard, flag missing deck",
+    "stop": "Missing rights, destination authority or indispensable source. Continue independent outputs.",
+    "skill": "presentations:Presentations"
+  }
+}
