@@ -48,3 +48,22 @@ python -B -m unittest discover -s tests
 Image generation and document rendering depend on the tools available in your environment. Automated checks cover file properties and recorded evidence. Review the final design, usage rights, and destination preview before publishing.
 
 [Skill instructions](SKILL.md) · [Project templates](assets/templates/) · [Quality checks](references/quality/control.md) · [Evaluation guide](evals/README.md)
+
+## Technical reference
+
+| Component | Details |
+| --- | --- |
+| Skill version | 3.0.1 |
+| Codex entry point | [Instructions](SKILL.md) |
+| Supporting material | [Task guides](references/) |
+| Runtime and integrations | Python 3.12 uses Pillow for images, pypdf for PDFs, jsonschema for records, and defusedxml for XML. Image generation and document editing depend on host tools. |
+
+**Installation check.** Open a new Codex session and invoke `$brandingoal`. The installed folder should contain `SKILL.md` directly. Keep its supporting directories together and store project files separately.
+
+**Verification.** Run the doctor and integrity checks above. Inspect the exported design at its target size before approving it.
+
+## Updates and support
+
+Review the [change history](https://github.com/poderemita/BRANDINGOAL/commits/main/) for fixes and enhancements. Record the commit ID when reproducing a result. To update, replace the complete skill folder from a single revision and repeat the verification step.
+
+For help, [open an issue](https://github.com/poderemita/BRANDINGOAL/issues) with the version, operating system, steps to reproduce, and expected and actual results. Remove credentials and private project data.
